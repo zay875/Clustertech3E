@@ -1,0 +1,16 @@
+# HPC / SLURM logs
+*.log
+
+# Archives
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Results / temp
+results/
+outputs/
+
+
